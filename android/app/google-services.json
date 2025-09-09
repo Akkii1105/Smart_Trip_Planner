@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "552547288919",
+    "project_id": "smart-trip-planner-c2fda",
+    "storage_bucket": "smart-trip-planner-c2fda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552547288919:android:6fecd3f39a6dc847956012",
+        "android_client_info": {
+          "package_name": "com.example.smart_trip_planner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "552547288919-jdvn41ua51rtifaud88djl63a1o8gmlf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBMEomyQ6Sknnk5rNfHSahCEJnP2327Eo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "552547288919-jdvn41ua51rtifaud88djl63a1o8gmlf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "552547288919-upibnuc25b4r4ubnu0se1mec1ugcuo3b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.smartTripPlanner"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
